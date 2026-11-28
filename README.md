@@ -31,7 +31,7 @@
 
 ## YEAR PROGRESS BAR
 
-⏳ **Year Progress** { ███████████████████████████▁▁▁ } 90.70 % as on ⏰ 28-11-2026.
+⏳ **Year Progress** { ███████████████████████████▁▁▁ } 90.96 % as on ⏰ 28-11-2026.
 
 ## 🏆 GitHub Trophies
 
