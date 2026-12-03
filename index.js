@@ -67,7 +67,10 @@ ${body}
 function header() {
   const lines = [
     [["$ ", "d"], ["whoami", "f"]],
-    [["Asijit Paul", "f h"], ["  ·  software developer @ ", "m"], ["MapUp", "b"], ["  ·  Kolkata, India", "m"]],
+    [["Asijit Paul", "f h"], ["  ·  Kolkata, India", "m"]],
+    [],
+    [["$ ", "d"], ["cat ", "f"], ["roles.txt", "b"]],
+    [["Senior SDE", "y"], ["  ·  ", "d"], ["CISO", "r"], ["  ·  ", "d"], ["Security Researcher", "g"], ["   @ ", "m"], ["MapUp", "b"]],
     [],
     [["$ ", "d"], ["cat ", "f"], ["team.txt", "b"]],
     [["The intelligence layer for transportation economics.", "f"]],
@@ -130,14 +133,43 @@ function stats(f) {
   return frame(840, 190, "stats --live", body);
 }
 
+// What I do, as four panes of one window.
+function areas() {
+  const panes = [
+    ["backend", "y", "Backend and data", ["APIs and services for", "tolls, routing, maps, GPS", "and fleet data."]],
+    ["security", "r", "Security", ["I lead security for the", "company: research, review,", "triage and hardening."]],
+    ["cloud", "b", "Cloud and DevOps", ["Infra, containers, CI/CD", "and keeping production", "healthy."]],
+    ["agents", "g", "AI agent workflows", ["Teams of coding agents on", "real engineering work, and", "the tooling to run them."]],
+  ];
+  let body = "";
+  panes.forEach(([tag, cls, title, lines], i) => {
+    const x = 1 + i * 209.5;
+    if (i) body += `<line x1="${x}" y1="32" x2="${x}" y2="188" stroke="${C.line}"/>`;
+    body += `<text x="${x + 18}" y="60" class="${cls} s">${esc(tag)}/</text>`;
+    body += `<text x="${x + 18}" y="86" class="f" style="font-size:15px;font-weight:600">${esc(title)}</text>`;
+    lines.forEach((l, j) => { body += `<text x="${x + 18}" y="${112 + j * 19}" class="m" style="font-size:11.5px">${esc(l)}</text>`; });
+  });
+  body += `<line x1="0" y1="188.5" x2="840" y2="188.5" stroke="${C.line}"/>`;
+  body += `<text x="19" y="210" class="d s">also: frontend and dashboards, when the product needs a face</text>`;
+  return frame(840, 226, "work --areas", body);
+}
+
 function readme(f) {
-  return `<a href="https://github.com/${USER}"><img src="assets/header.svg" width="100%" alt="Asijit Paul, software developer at MapUp, Kolkata, India"></a>
+  return `<a href="https://github.com/${USER}"><img src="assets/header.svg" width="100%" alt="Asijit Paul, Senior SDE, CISO and security researcher at MapUp, Kolkata, India"></a>
 
-I'm Asijit, a software developer at [MapUp](https://mapup.ai) in Kolkata. This is my work account; most of what I do here lives in private repositories.
+I'm Asijit. At [MapUp](https://mapup.ai) I wear three hats: **Senior Software Development Engineer**, **CISO**, and **security researcher**. This is my work account; most of what I do here lives in private repositories.
 
-## At work
+## What I do
 
-MapUp builds the intelligence layer for transportation economics: using GPS and AI to detect tolls in real time and audit toll invoices for fleets. I work on the software behind that.
+<img src="assets/areas.svg" width="100%" alt="Four areas: backend and data, security, cloud and DevOps, AI agent workflows">
+
+MapUp builds the intelligence layer for transportation economics. My part of that:
+
+- **Build** the backend: APIs and services for tolls, routing and maps, and GPS and fleet data.
+- **Secure** it: I lead security for the company, and do the research, reviews and triage myself.
+- **Run** it: cloud infrastructure, containers and CI/CD.
+- **Multiply** it: I run teams of AI coding agents on real engineering work and build the tooling that makes that practical.
+- **Show** it: frontend and dashboards when the product needs a face.
 
 ## After hours
 
@@ -166,6 +198,7 @@ Open-source tools I build on my personal account, [@${PERSONAL}](https://github.
 | **Languages** | Go · Python · JavaScript · TypeScript · Java · C/C++ · SQL · Shell |
 | **Frontend** | React · Node.js |
 | **Infra** | AWS · Docker · Kubernetes · Linux · CI/CD |
+| **Security** | Security research · application and cloud security |
 | **Daily drivers** | Claude Code · Herdr · OpenRig · VS Code |
 
 ## Find me
@@ -180,6 +213,7 @@ Open-source tools I build on my personal account, [@${PERSONAL}](https://github.
   fs.writeFileSync("assets/facts.json", JSON.stringify(f, null, 2) + "\n");
   fs.writeFileSync("assets/header.svg", header());
   fs.writeFileSync("assets/stats.svg", stats(f));
+  fs.writeFileSync("assets/areas.svg", areas());
   const star = (repo) => `★ ${f.repoStars?.[repo] ?? 0}`;
   fs.writeFileSync("assets/card-herdr.svg", card("herdr-config", "Herdr layout + mods", "y", "A true-black Herdr workspace with a built-in code editor and an agent status board.", [["JavaScript", "m", C.yellow], [star("herdr-config"), "y"], ["MIT", "d"]]));
   fs.writeFileSync("assets/card-gitanyupdate.svg", card("GitAnyUpdate", "VS Code extension", "g", "Manage GitHub Projects V2 from VS Code: boards, items and status without leaving the editor.", [["TypeScript", "m", C.blue], [`${num(f.downloads ?? 0)} downloads`, "g"], [`v${f.extVersion ?? ""}`, "d"]]));

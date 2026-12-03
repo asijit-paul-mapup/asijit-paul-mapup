@@ -1,10 +1,18 @@
-<a href="https://github.com/asijit-paul-mapup"><img src="assets/header.svg" width="100%" alt="Asijit Paul, software developer at MapUp, Kolkata, India"></a>
+<a href="https://github.com/asijit-paul-mapup"><img src="assets/header.svg" width="100%" alt="Asijit Paul, Senior SDE, CISO and security researcher at MapUp, Kolkata, India"></a>
 
-I'm Asijit, a software developer at [MapUp](https://mapup.ai) in Kolkata. This is my work account; most of what I do here lives in private repositories.
+I'm Asijit. At [MapUp](https://mapup.ai) I wear three hats: **Senior Software Development Engineer**, **CISO**, and **security researcher**. This is my work account; most of what I do here lives in private repositories.
 
-## At work
+## What I do
 
-MapUp builds the intelligence layer for transportation economics: using GPS and AI to detect tolls in real time and audit toll invoices for fleets. I work on the software behind that.
+<img src="assets/areas.svg" width="100%" alt="Four areas: backend and data, security, cloud and DevOps, AI agent workflows">
+
+MapUp builds the intelligence layer for transportation economics. My part of that:
+
+- **Build** the backend: APIs and services for tolls, routing and maps, and GPS and fleet data.
+- **Secure** it: I lead security for the company, and do the research, reviews and triage myself.
+- **Run** it: cloud infrastructure, containers and CI/CD.
+- **Multiply** it: I run teams of AI coding agents on real engineering work and build the tooling that makes that practical.
+- **Show** it: frontend and dashboards when the product needs a face.
 
 ## After hours
 
@@ -33,6 +41,7 @@ Open-source tools I build on my personal account, [@paulasijit](https://github.c
 | **Languages** | Go · Python · JavaScript · TypeScript · Java · C/C++ · SQL · Shell |
 | **Frontend** | React · Node.js |
 | **Infra** | AWS · Docker · Kubernetes · Linux · CI/CD |
+| **Security** | Security research · application and cloud security |
 | **Daily drivers** | Claude Code · Herdr · OpenRig · VS Code |
 
 ## Find me
