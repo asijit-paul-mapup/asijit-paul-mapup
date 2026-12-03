@@ -28,6 +28,10 @@ Open-source tools I build on my personal account, [@paulasijit](https://github.c
 - **[herdr-config](https://github.com/paulasijit/herdr-config)** is a layout and two mods for [Herdr](https://herdr.dev), the app for running coding agents in terminals: a code editor with completion and format-on-save, and a board that shows which agent is waiting for you.
 - **[GitAnyUpdate](https://open-vsx.org/extension/GitANyUpdate/git-any-update)** lets you manage GitHub Projects V2 without leaving VS Code. 12.5k downloads on Open VSX.
 
+## Trophies
+
+<img src="assets/trophies.svg" width="100%" alt="Trophy shelf: a rank from C to S for each of my GitHub numbers">
+
 ## Numbers
 
 <img src="assets/stats.svg" width="100%" alt="12.5k extension downloads, 8 followers">
