@@ -26,7 +26,7 @@ Open-source tools I build on my personal account, [@paulasijit](https://github.c
 </p>
 
 - **[herdr-config](https://github.com/paulasijit/herdr-config)** is a layout and two mods for [Herdr](https://herdr.dev), the app for running coding agents in terminals: a code editor with completion and format-on-save, and a board that shows which agent is waiting for you.
-- **[GitAnyUpdate](https://open-vsx.org/extension/GitANyUpdate/git-any-update)** lets you manage GitHub Projects V2 without leaving VS Code. 12.5k downloads on Open VSX.
+- **[GitAnyUpdate](https://open-vsx.org/extension/GitANyUpdate/git-any-update)** lets you manage GitHub Projects V2 without leaving VS Code. 12.6k downloads on Open VSX.
 
 ## Trophies
 
@@ -36,7 +36,7 @@ Open-source tools I build on my personal account, [@paulasijit](https://github.c
 
 ## Numbers
 
-<img src="assets/stats.svg" width="100%" alt="12.5k extension downloads, 8 followers">
+<img src="assets/stats.svg" width="100%" alt="12.6k extension downloads, 8 followers">
 
 <sub>Drawn by a script in this repo once a day. No third-party badge services.</sub>
 
