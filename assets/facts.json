@@ -5,21 +5,12 @@
   "repoStars": {
     "herdr-config": 3
   },
-  "downloads": 12629,
+  "downloads": 12630,
   "extVersion": "0.2.3",
   "contributions": 1572,
   "prs": 5,
   "issues": 0,
   "calendar": [
-    [
-      0,
-      1,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
     [
       0,
       0,
@@ -486,6 +477,9 @@
       9,
       0,
       0,
+      0
+    ],
+    [
       0
     ]
   ]
