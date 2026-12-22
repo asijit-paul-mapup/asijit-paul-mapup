@@ -32,7 +32,7 @@ Open-source tools I build on my personal account, [@paulasijit](https://github.c
 
 <img src="assets/trophies.svg" width="100%" alt="Trophy shelf: a rank from C to S for each of my GitHub numbers">
 
-<img src="assets/contributions.svg" width="100%" alt="1.6k contributions in the last year, one square per day">
+<img src="assets/contributions.svg" width="100%" alt="1.5k contributions in the last year, one square per day">
 
 ## Numbers
 
