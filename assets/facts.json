@@ -5,7 +5,7 @@
   "repoStars": {
     "herdr-config": 3
   },
-  "downloads": 12722,
+  "downloads": 12724,
   "extVersion": "0.2.3",
   "contributions": 1562,
   "prs": 5,
@@ -483,6 +483,7 @@
       0,
       0,
       1,
+      0,
       0,
       0
     ]
